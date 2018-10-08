@@ -25,4 +25,6 @@ Selection Review: Veronica Smith
 * Career stage diversity
 * Other diversity indicators
  
-## 5.  Our application includes the opportunity to give permission to be contacted to participate in a study qualitative study to understand challenges to participation and successful learning outcomes. We intend to learn more about how to design Waterhackweek to be an inclusive environment for selected individuals from target populations that currently represent low participation: primary care givers of children (birth to age 16), African-American men, indigenous undergraduates, Latin-American women, LGBTQ participants.
+## 5.  Diversity & Inclusion investigations
+
+Our application includes the opportunity to give permission to be contacted to participate in a study qualitative study to understand challenges to participation and successful learning outcomes. We intend to learn more about how to design Waterhackweek to be an inclusive environment for selected individuals from target populations that currently represent low participation: primary care givers of children (birth to age 16), African-American men, indigenous undergraduates, Latin-American women, LGBTQ participants.
