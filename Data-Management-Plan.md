@@ -18,3 +18,7 @@ All HydroShare resources have a landing page the displays the resource’s metad
 ***Plans for Archiving Data***
  
 HydroShare will serve as the archival system for results from this project. Curated research products (e.g., datasets, models, etc.) published in HydroShare are citable for use in peer-reviewed journal articles, conference presentations and proceedings, and other formal publications using a formal digital object identifier (DOI). HydroShare and all of its attendant systems are hosted on fault-tolerant, enterprise-class servers dedicated to the HydroShare system and housed in the Renaissance Computing Institute’s (RENCI’s) managed, climate controlled, UPS-backed information technology facility, ensuring the reliability of the HydroShare system. All source code developed as part of this project will be openly shared in GitHub repositories associated with the HydroShare project.
+
+***Protecting personal application data***
+Personally identifiable information about applicants will be maintained on a protected server in password protected files and only accessible to researchers on the grant and the selection panel. Application information will be assigned a unique ID for each person. Data for selection and analysis will be de-identified before shared with analysts, the selection panel or others. 
+
