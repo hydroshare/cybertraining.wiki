@@ -1,4 +1,4 @@
-In order to contribute in meaningful ways to solving the complex hydrology problems of our age, we need more than disciplinary diversity. We also need  people with different personal backgrounds coming together at Waterhackweek and building a supportive community.
+In order to contribute in meaningful ways to solving the complex water problems of our age, we need more than disciplinary diversity. We also need  people with different personal backgrounds coming together at Waterhackweek and building a supportive sustainable community.
 
 # Diversity & Inclusion Methods (0-5) 
 0) Define the target for a diverse Waterhackweek participant
