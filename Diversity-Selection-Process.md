@@ -3,8 +3,8 @@
 1) Distribution and Promotions to recruit target audiences 
 2) Application designed to reduce stereotype selection
 3) Diverse expert panel composed of target audience to minimize bias 
-4) four tier selection process to prioritize leadership, qualification, domain diversity, career stage diversity, and other diversity indicators. 
-5) design of upcoming qualitative study for determining the success of target 'canary' populations to understand challenges to participation and successful learning outcomes. We intend to learn more about how to design Waterhackweek to be an inclusive environment for selected individuals from target populations that currently represent low participation: primary care givers of children (birth to age 16), African-American men, indigenous undergraduates, Latin-American women, LGBTQ and non-gender conforming participants.
+4) Tiered selection process to prioritize leadership, qualification, domain diversity, career stage diversity, and other diversity indicators. 
+5) Design of qualitative study for determining the success of target populations 
 
 ## 0. Diversity Target 
 
@@ -18,8 +18,11 @@ Anthony Arendt, Bart Nijssen, Emilio Mayorga, Tony Castronova, TBD
 
 Selection Review: Veronica Smith
 
-
-Distribution of application and Waterhackweek pr
-By distributing application recruiting 
-
-0.  Diverse panel 
+## 4. Tiered selection process 
+* Leadership 
+* Qualification
+* Domain diversity
+* Career stage diversity
+* Other diversity indicators
+ 
+## 5.  Our application includes the opportunity to give permission to be contacted to participate in a study qualitative study to understand challenges to participation and successful learning outcomes. We intend to learn more about how to design Waterhackweek to be an inclusive environment for selected individuals from target populations that currently represent low participation: primary care givers of children (birth to age 16), African-American men, indigenous undergraduates, Latin-American women, LGBTQ participants.
