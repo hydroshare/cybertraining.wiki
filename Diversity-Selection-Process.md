@@ -1,4 +1,4 @@
-# Diversity & Inclusion Methods: 
+# Diversity & Inclusion Methods (0-5) 
 0) Define the target for a diverse Waterhackweek participant
 1) Distribution and Promotions to recruit target audiences 
 2) Application designed to reduce stereotype selection
