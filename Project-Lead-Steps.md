@@ -9,12 +9,14 @@ Instructions for project leads:
 
 Reminder:  Waterhackweek particpants are volunteers attending for their own training and educational goals. There is no guarantee of specific outcomes.  Project leads should be excited to integrate of new ideas and technology at the discretion of the participants. 
 
-Project sponsors(invited/in development): 
-ESIP - operational mesh networks at hurricanes
-WestHub - drinking water in California
-(invited) PREEVENTS UW Team - landlab coupling for sediment and flooding
-CUAHSI and NCAR - WRF-Hydro for continental and local scale model
-(invited) HydroShare Pangeo  - scalability of SUMMA modeling 
-TBD based on applications
-TBD  based on applications  
-TBD  based on applications  
+Our hope is to have 8-10 projects. Not all projects may have pre-event preparation work, not all 
+
+Projects (invited/applied/in development): 
+* ESIP - operational mesh networks at hurricanes
+* WestHub - drinking water in California
+* (invited) PREEVENTS UW Team - landlab coupling for sediment and flooding
+* CUAHSI and NCAR - WRF-Hydro for continental and local scale model
+* (invited) HydroShare Pangeo  - scalability of SUMMA modeling 
+* TBD based on applications
+* TBD  based on applications  
+* TBD  based on applications  
