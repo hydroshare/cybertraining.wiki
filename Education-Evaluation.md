@@ -19,7 +19,7 @@ This matrix can also be used to provide a budget recommendation to implement the
 **Step 2 - DEVELOP** with the leadership team
 Upon approval of the design, education evaluators support the creation of a University of Washington IRB submission for approval or exemption, depending on what is appropriate.  This work also includes application to review, candidate selection process, document review of the grant proposal and other relevant historical documents from previous hack projects. 
 
-_Outcomes of Education Evaluation_
+_Outcomes of Education Evaluation Design & Development_
 
 • Summary of grant aims
 
@@ -29,7 +29,7 @@ _Outcomes of Education Evaluation_
 
 • CYBER training theory of action and theory of change program
 
-Step 3 - EVALUATE education outcomes of participants 
+**Step 3 - EVALUATE** education outcomes of participants 
 Plans coming soon!
 
 
