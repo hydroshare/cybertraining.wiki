@@ -2,7 +2,7 @@ Our team is partnering with [Data2Insights](https://data2insight.com/) for indep
 
 The Education Evaluation process includes:
 
-Step 1 - DESIGN with the leadership team
+**Step 1 - DESIGN** with the leadership team
 
 • Identify the 2-3 key goals/aims for the NSF grant
 
@@ -16,10 +16,10 @@ measurement and evaluation design matrix including specification of data collect
 collection timeline, data sources, and data analysis appropriate for meeting the knowledge needs identified.
 This matrix can also be used to provide a budget recommendation to implement the measurement and evaluation design. 
 
-Step 2 - DEVELOP with the leadership team
+**Step 2 - DEVELOP** with the leadership team
 Upon approval of the design, education evaluators support the creation of a University of Washington IRB submission for approval or exemption, depending on what is appropriate.  This work also includes application to review, candidate selection process, document review of the grant proposal and other relevant historical documents from previous hack projects. 
 
-Outcomes of Education Evaluation
+_Outcomes of Education Evaluation_
 
 • Summary of grant aims
 
