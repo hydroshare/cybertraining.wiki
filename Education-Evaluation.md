@@ -1,8 +1,8 @@
-Our team is partnering with [Data2Insights](https://data2insight.com/) for independent evaluation of our project. 
+Our team is partnering with [data2insight](https://data2insight.com/) for independent evaluation of our project. 
 
-The Education Evaluation process includes:
+The education program evaluation process includes:
 
-**Step 1 - DESIGN** with the leadership team
+** Step 1a – Leadership team DESIGNs ** the program and identifies knowledge needs
 
 • Identify the 2-3 key goals/aims for the NSF grant
 
