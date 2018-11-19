@@ -11,25 +11,36 @@ In order to contribute in meaningful ways to solving the complex water problems 
 ## 0. Diversity Target 
 Our aim is to create Waterhackweek cohorts and community that includes at least 50% of participants who identify as women, and up to 10% of participants who identify as non-binary or transgender. We also aim to create a cohort that consists of up to 50% people of color, 10% LGBTQ, and 10% of bi- or multi-lingual students. We focus on recruiting and promotions before the event, and inclusive approaches during the event to create an environment where every participant can benefit from the community intersectionality of disciplinary and personal diversity. 
 
+Table 1. Groupings of participants by target populations. 
+
+| Bin | Diversity Target | Population  |
+|-----|----------------------------------|--------------------------------------------|
+| 1 | 50% Women | 50% Men |
+| 2 | 10% Non-Binary or Transgender | 90% Binary |
+| 3 | 50% People of Color | 50% White, European American, or Caucasian |
+| 4 | 10% LQBTQ | 90% Ally and others |
+| 5 | 10 % Bi-lingual or multi-lingual | 90% English-only |
+| 6 | All participants | All participants |
+
 ## 1. Distribution and Promotion of Application Announcements
 
-[List of targeted promotions and tactics to recruit minority participants]
+We have a total of X distribution lists, with Y specific to groups with membership from our target populations. 
 
 ## 2. Application Design
-Our application is designed to avoid stereotyping by refraining to ask personal information as part of the application, but to invite participants who would like to share their personal information at a later time.  We hope this reduces the burden on minorities to identify their minority status, which may be a distraction to focus on describing their academic goals and expertise.  
+Our application is designed to avoid stereotyping by refraining to ask personal information as part of the application, but to invite participants who would like to share their personal information at a later time.  This approach reduces the burden on minorities to identify their minority status, which may be a distraction to focus on describing their academic goals and expertise.  
 
 ## 3. Application Selection Panel
-Anissa Tanweer, Nicoleta Cristea, Lily McGill, Patrica Ordonez, Bernease Herman,
-Anthony Arendt, Bart Nijssen, Emilio Mayorga, Tony Castronova, TBD
+Christina Bandaragoda, Veronica Smith, Nicoleta Cristea, Lily McGill, Anthony Arendt
+Invited: Anissa Tanweer, Patrica Ordonez, Bernease Herman
 
 Selection Review: Veronica Smith, Christina Bandaragoda, Sarah Stone
 
 ## 4. Tiered selection process 
-* Leadership 
-* Qualification
-* Domain diversity
-* Career stage diversity
-* Other diversity indicators
+* Motivation & Leadership - top 30% from each group of participants in bin (Table 1 above)
+* Qualifications: Minimum Python coding experience or commitment to attend training before Waterhackweek. 
+* Domain diversity: 10 water-related areas of research (e.g. lakes & estuaries, snow & ice, etc.)
+* Career stage diversity: 6 categories (e.g. graduate student, faculty member, industry scientist).
+
  
 ## 5.  Diversity & Inclusion investigations
 
