@@ -34,7 +34,7 @@ The application panel is following the  [UW Data Security and Privacy Agreeement
 
 Christina Bandaragoda, Veronica Smith, Nicoleta Cristea, Lily McGill, Anthony Arendt, Rachael Murray 
 
-Selection Review: Thiago Cuoto, Daniella Hoppenkhothen
+Independent review of the selection process will be conducted by these volunteers (invited): Thiago Cuoto, Daniella Hoppenkhothen
 
 ## 4. Tiered selection process 
 * Motivation & Leadership - top 30% from each group of participants in bin (Table 1 above)
