@@ -14,13 +14,12 @@ Our aim is to create Waterhackweek cohorts and community that includes at least 
 Table 1. Groupings of participants by target populations. 
 
 | Bin | Diversity Target | Population  |
-|-----|----------------------------------|--------------------------------------------|
+|-----|---------------------------------|--------------------------------------------|
 | 1 | 50% Women | 50% Men |
-| 2 | 10% Non-Binary or Transgender | 90% Binary |
-| 3 | 50% People of Color | 50% White, European American, or Caucasian |
-| 4 | 10% LQBTQ | 90% Ally and others |
-| 5 | 10 % Bi-lingual or multi-lingual | 90% English-only |
-| 6 | All participants | All participants |
+| 2 | 3% Non-Binary or Transgender | 97% Binary |
+| 3 | 87% People of Color | 13% White, European American, or Caucasian |
+| 4 | 7% LQBTQ | 93% Ally and others |
+| 5 | 95% Bi-lingual or multi-lingual | 5% English-only |
 
 ## 1. Distribution and Promotion of Application Announcements
 
