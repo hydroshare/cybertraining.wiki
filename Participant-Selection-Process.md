@@ -21,6 +21,33 @@ Table 1. Groupings of participants by target populations.
 | 4 | 7% LQBTQ | 93% Ally and others |
 | 5 | 95% Bi-lingual or multi-lingual | 5% English-only |
 
+
+## 1. Distribution and Promotion of Application Announcements
+
+We have a total of X distribution lists, with Y specific to groups with membership from our target populations. 
+
+## 2. Application Design
+Our application is designed to avoid stereotyping by refraining to ask personal information as part of the application, but to invite participants who would like to share their personal information at a later time.  This approach reduces the burden on minorities to identify their minority status, which may be a distraction to focus on describing their academic goals and expertise.  
+
+## 3. Application Selection Panel 
+The application panel is following the  [UW Data Security and Privacy Agreeement](https://github.com/hydroshare/cybertraining/blob/master/UW%20DSPA.pdf)
+
+Christina Bandaragoda, Veronica Smith, Nicoleta Cristea, Lily McGill, Anthony Arendt, Rachael Murray 
+
+Independent review of the selection process will be conducted by these volunteers (invited): Thiago Cuoto, Daniella Hoppenkhothen
+
+## 4. Tiered selection process 
+* Motivation & Leadership - top 30% from each group of participants in bin (Table 1 above)
+* Qualifications: Minimum Python coding experience or commitment to attend training before Waterhackweek. 
+* Domain diversity: 10 water-related areas of research (e.g. lakes & estuaries, snow & ice, etc.)
+* Career stage diversity: 6 categories (e.g. graduate student, faculty member, industry scientist).
+
+ 
+## 5.  Diversity & Inclusion investigations
+
+Our application includes the opportunity to give permission to be contacted to participate in a study qualitative study to understand challenges to participation and successful learning outcomes. We intend to learn more about how to design Waterhackweek to be an inclusive environment for selected individuals from target populations that currently represent low participation: primary care givers of children (birth to age 16), African-American men, indigenous undergraduates, Latin-American women, LGBTQ participants.
+
+
 Table 2. Demographic Diversity Indicators from applicant demographics for Waterhackweek 2018
 
 | Demographic Diversity Indicator | Global diversity targets based on world population | UW (Campus Mean n=3) | Waterhack week Applicant Diversity   Target 2021 | Waterhack week 2018 Applicants & Instructors (n=65) |
@@ -48,28 +75,3 @@ Table 4. Gender, Sexuality, Language Diversity Indicators from applicant demogra
 | Transgender   or gender non-conforming people  | 3% | Not reported | 3% | 2% |
 | People   who identify as a woman | 50% | 53% | 50% | 42% |
 | People   who speak any of the languages in the world other than English  | 95% | Not reported | 95% | 49% |
-
-## 1. Distribution and Promotion of Application Announcements
-
-We have a total of X distribution lists, with Y specific to groups with membership from our target populations. 
-
-## 2. Application Design
-Our application is designed to avoid stereotyping by refraining to ask personal information as part of the application, but to invite participants who would like to share their personal information at a later time.  This approach reduces the burden on minorities to identify their minority status, which may be a distraction to focus on describing their academic goals and expertise.  
-
-## 3. Application Selection Panel 
-The application panel is following the  [UW Data Security and Privacy Agreeement](https://github.com/hydroshare/cybertraining/blob/master/UW%20DSPA.pdf)
-
-Christina Bandaragoda, Veronica Smith, Nicoleta Cristea, Lily McGill, Anthony Arendt, Rachael Murray 
-
-Independent review of the selection process will be conducted by these volunteers (invited): Thiago Cuoto, Daniella Hoppenkhothen
-
-## 4. Tiered selection process 
-* Motivation & Leadership - top 30% from each group of participants in bin (Table 1 above)
-* Qualifications: Minimum Python coding experience or commitment to attend training before Waterhackweek. 
-* Domain diversity: 10 water-related areas of research (e.g. lakes & estuaries, snow & ice, etc.)
-* Career stage diversity: 6 categories (e.g. graduate student, faculty member, industry scientist).
-
- 
-## 5.  Diversity & Inclusion investigations
-
-Our application includes the opportunity to give permission to be contacted to participate in a study qualitative study to understand challenges to participation and successful learning outcomes. We intend to learn more about how to design Waterhackweek to be an inclusive environment for selected individuals from target populations that currently represent low participation: primary care givers of children (birth to age 16), African-American men, indigenous undergraduates, Latin-American women, LGBTQ participants.
