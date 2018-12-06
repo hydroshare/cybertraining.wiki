@@ -30,7 +30,8 @@ We have a total of X distribution lists, with Y specific to groups with membersh
 Our application is designed to avoid stereotyping by refraining to ask personal information as part of the application, but to invite participants who would like to share their personal information at a later time.  This approach reduces the burden on minorities to identify their minority status, which may be a distraction to focus on describing their academic goals and expertise.  
 
 ## 3. Application Selection Panel 
-The application panel is following the UW Data Security and Privacy Agreement
+The application panel is following the [UW Data Security and Privacy Agreement](cybertraining/UW DSPA.pdf)
+
 Christina Bandaragoda, Veronica Smith, Nicoleta Cristea, Lily McGill, Anthony Arendt, Rachael Murray 
 
 Selection Review: Thiago Cuoto, Daniella Hoppenkhothen
