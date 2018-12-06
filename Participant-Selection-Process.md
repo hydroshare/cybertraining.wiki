@@ -22,6 +22,7 @@ Table 1. Groupings of participants by target populations.
 | 5 | 95% Bi-lingual or multi-lingual | 5% English-only |
 
 Table 2. Applicant demographics for Waterhackweek 2018
+
 | Diversity   Indicator | Global diversity targets based on   world population | UW (Campus Mean n=3) | Waterhack week Applicant Diversity   Target 2021 | Waterhack week 2018 Applicants   & Instructors (n=65) |
 |--------------------------------------------------------------------------|------------------------------------------------------|----------------------|--------------------------------------------------|-------------------------------------------------------|
 | Demographic |  |  |  |  |
