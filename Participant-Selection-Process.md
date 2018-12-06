@@ -21,6 +21,29 @@ Table 1. Groupings of participants by target populations.
 | 4 | 7% LQBTQ | 93% Ally and others |
 | 5 | 95% Bi-lingual or multi-lingual | 5% English-only |
 
+Table 2. Applicant demographics for Waterhackweek 2018
+| Diversity   Indicator | Global diversity targets based on   world population | UW (Campus Mean n=3) | Waterhack week Applicant Diversity   Target 2021 | Waterhack week 2018 Applicants   & Instructors (n=65) |
+|--------------------------------------------------------------------------|------------------------------------------------------|----------------------|--------------------------------------------------|-------------------------------------------------------|
+| Demographic |  |  |  |  |
+|--------------------------------------------------------------------------|------------------------------------------------------|----------------------|--------------------------------------------------|-------------------------------------------------------|
+| Asian   (Includes India) | 51% | 24% | 51% | 35% |
+| Pan-African,   African-American or Black | 14% | 7% | 14% | 14% |
+| White, European   American, or Caucasian | 13% | 41% | 13% | 35% |
+| Latinx  | 9% | 9% | 9% | 6% |
+| Indigenous People   (including Pacific Islanders) | 5% | 3% | 5% | 0% |
+| Not indicated | 2% | 2% | 2% | 9% |
+| More than one  | 6% | 6% | 6% | 0% |
+|--------------------------------------------------------------------------|------------------------------------------------------|----------------------|--------------------------------------------------|-------------------------------------------------------|
+| Geographic |  |  |  |  |
+| North   American (U.S. or Canada) | 5% | 89% | 75% | 74% |
+| International | 95% | 11% | 25% | 26% |
+|--------------------------------------------------------------------------|------------------------------------------------------|----------------------|--------------------------------------------------|-------------------------------------------------------|
+| Gender,   Sexuality, Language |  |  |  |  |
+| GLB   People (U.S.; Gallup, 2016) | 7% | Not reported | 4% | 5% |
+| Transgender   or gender non-conforming people  | 3% | Not reported | 3% | 2% |
+| People   who identify as a woman | 50% | 53% | 50% | 42% |
+| People   who speak any of the languages in the world other than English  | 95% | Not reported | 95% | 49% |
+
 ## 1. Distribution and Promotion of Application Announcements
 
 We have a total of X distribution lists, with Y specific to groups with membership from our target populations. 
